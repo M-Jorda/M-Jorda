@@ -1,61 +1,51 @@
-# ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=40&duration=2000&pause=1000&center=true&vCenter=true&width=1000&height=100&lines=M-JORDA)
+# Melchior Jorda
 
-![Avatar](https://developers.giphy.com/branch/master/static/api-512d36c09662682717108a38bbb5c57d.gif)
+**Développeur en reconversion vers l'AI engineering**, actuellement à l'école 42, avec un socle C/C++. Basé en Espagne.
+**Disponible pour un poste en Espagne ou en télétravail.**
 
-## Links
-- [English version](../README.md)
-- [Versión en Español](README_ES.md)
+[English](../README.md) · **Français** · [Español](README_ES.md)
 
-## À propos de moi
+Je construis des applications où un modèle de langage fait un travail utile, et où sa réponse est vérifiée avant d'être crue.
 
-Je suis Melchior Jorda, développeur full stack polyvalent. Basé en Espagne, je suis passionné par le développement web et mobile, l'organisation de projets et la résolution de problèmes complexes.
+## Projets principaux
+
+### [NEXUS](https://github.com/M-Jorda/nexus) : un « second cerveau » local d'abord, avec IA
+Application Android et API auto-hébergée. Synchronisation hors ligne, repli entre fournisseurs de LLM, recherche dans les notes et validation des réponses du modèle.
+`TypeScript` `React Native` `Fastify` `PostgreSQL` `Redis` · [Démo web](https://melchior-jorda.online/nexus)
+
+### [Sentinel](https://github.com/M-Jorda/sentinel) : des rapports d'incident vérifiables
+Détecte les activités suspectes dans des journaux de serveur, fait rédiger un rapport par un LLM, puis vérifie chaque fait dans la base. Comprend un banc d'essai de modèles.
+`Python` `Django` `PostgreSQL` `Celery` `Docker` `Ollama`
+
+### [Budget](https://github.com/M-Jorda/budget) : finances personnelles auto-hébergées
+Lit des relevés bancaires, contrôle les soldes avant l'import, compare chaque mois à des plafonds, avec une application Android.
+`Python` `FastAPI` `SQLite` `Kotlin` `Jetpack Compose`
+
+## Issus de l'école 42
+
+- [philosophers](https://github.com/M-Jorda/philosophers) : la concurrence en C.
+- [Modules CPP](https://github.com/M-Jorda/CPP) : C++ orienté objet, modules 00 à 09.
+
+## Ma façon de travailler
+
+Je construis mes applications récentes avec **Claude Code**. Je décide quoi construire, je choisis entre les architectures, je fixe les règles suivies par les agents et je teste le résultat. Le README de chaque projet dit ce qui a été vérifié et ce qui ne l'a pas été.
 
 ## Compétences
 
-- Langages : HTML/CSS, JavaScript, PHP, Java, C
-- Frameworks : Bootstrap, Angular, Symfony
-- Bases de données : MySQL
-- Outils : VSCode, Bitbucket, Trello, Figma, PhpStorm, PhpMyAdmin
-- Technologies : Node.js, Electron.js, jQuery
+- **Langages :** Python, TypeScript, C, C++
+- **IA :** API de LLM (Claude, Gemini), modèles locaux avec Ollama, recherche augmentée, sorties structurées
+- **Outils :** Docker, PostgreSQL, Git
 
-## Projets récents
+## Parcours
 
-[Site personnel](https://github.com/M-Jorda/melchior-jorda.online)
+- **École 42**, tronc commun en cours (cercle 5)
+- **Diplôme de développeur web et mobile**, ENI (2023–2024)
+- **Stage de développement web** (2024) : participation à une application de quiz pour un escape game
 
-## Expériences professionnelles
+## Langues parlées
 
-### Stagiaire Développeur Web
-2024
-- Développement d'une application de quiz et d'un site web pour événements
-- Amélioration des compétences en programmation orientée objet (OOP)
-
-### Développeur Web et Mobile
-2023 - Présent
-- Développement d'applications web et mobiles avec HTML, Bootstrap, JavaScript et Angular
-- Utilisation de Symfony pour le développement backend
-- Gestion de projet avec Trello et gestion de version avec Git
-
-## Éducation
-
-- Common core, School 42 (largest network of IT schools in the world), 2024 - 2025
-- Diplôme de Développeur Web et Mobile, ENI School of Informatic (2023 - 2024)
-
-## Certifications
-
-- **Introduction à HTML, CSS et SQL** (Sololearn): Démontrant mes bases solides en développement web et bases de données.
-- **Intermédiaire en Java** (Sololearn): Renforçant mes compétences en programmation orientée objet.
-- **Galactic Solver Problem** (NASA): Participant au concours international organisé par la NASA
+Français (langue maternelle), anglais (courant), espagnol (conversation)
 
 ## Contact
 
-- [Email](mailto:jorda.j.fr@gmail.com)
-- [Linkedin](https://www.linkedin.com/in/melchior-jorda-354a31270/)
-- [Website](melchior-jorda.online)
-
-## Statistiques GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=M-Jorda&show_icons=true&theme=radical)
-
-## Langages populaires
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=M-Jorda&layout=compact&theme=radical)
+[Site](https://melchior-jorda.online) · [LinkedIn](https://www.linkedin.com/in/melchior-jorda-354a31270/) · [E-mail](mailto:jorda.j.fr@gmail.com)

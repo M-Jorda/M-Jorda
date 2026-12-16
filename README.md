@@ -1,61 +1,51 @@
-# ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=40&duration=2000&pause=1000&center=true&vCenter=true&width=1000&height=100&lines=M-JORDA)
+# Melchior Jorda
 
-![Avatar](https://developers.giphy.com/branch/master/static/api-512d36c09662682717108a38bbb5c57d.gif)
+**Developer moving into AI engineering**, currently at School 42, with a C/C++ foundation. Based in Spain.
+**Open to opportunities in Spain or remote.**
 
-## Links
-- [Version française](README/README_FR.md)
-- [Versión en Español](README/README_ES.md)
+**English** · [Français](README/README_FR.md) · [Español](README/README_ES.md)
 
-## About Me
+I build applications where a language model does useful work and its output is checked before it is trusted.
 
-I am Melchior Jorda, a versatile full-stack developer. Based in Spain, I am passionate about web and mobile development, project organization, and solving complex problems.
+## Featured projects
+
+### [NEXUS](https://github.com/M-Jorda/nexus): a local-first "second brain" with AI
+Android app and self-hosted API. Offline-first sync, a fallback between LLM providers, retrieval over notes, and validation of model output.
+`TypeScript` `React Native` `Fastify` `PostgreSQL` `Redis` · [Live web demo](https://melchior-jorda.online/nexus)
+
+### [Sentinel](https://github.com/M-Jorda/sentinel): incident briefings you can check
+Detects suspicious activity in server logs, has an LLM write a briefing, then verifies every fact against the database. Includes a model benchmark.
+`Python` `Django` `PostgreSQL` `Celery` `Docker` `Ollama`
+
+### [Budget](https://github.com/M-Jorda/budget): self-hosted personal finance
+Reads bank statements, checks the balances before importing, compares each month with spending limits, with an Android client.
+`Python` `FastAPI` `SQLite` `Kotlin` `Jetpack Compose`
+
+## From School 42
+
+- [philosophers](https://github.com/M-Jorda/philosophers): concurrency in C.
+- [CPP modules](https://github.com/M-Jorda/CPP): object-oriented C++, modules 00 to 09.
+
+## How I work
+
+I build my recent applications with **Claude Code**. I decide what to build, choose between architecture options, set the rules the agents follow and test the result. Each project README says what was verified and what was not.
 
 ## Skills
 
-- **Languages**: HTML/CSS, JavaScript, PHP, Java, C
-- **Frameworks**: Bootstrap, Angular, Symfony
-- **Databases**: MySQL
-- **Tools**: VSCode, Bitbucket, Trello, Figma, PhpStorm, PhpMyAdmin
-- **Technologies**: Node.js, Electron.js, jQuery
+- **Languages:** Python, TypeScript, C, C++
+- **AI:** LLM APIs (Claude, Gemini), local models with Ollama, retrieval, structured output
+- **Tools:** Docker, PostgreSQL, Git
 
-## Recent Projects
+## Background
 
-[Personal Website](https://github.com/M-Jorda/melchior-jorda.online)
+- **School 42**, common core in progress (circle 5)
+- **Web and Mobile Developer diploma**, ENI (2023–2024)
+- **Web developer intern** (2024): helped build a quiz application for an escape game
 
-## Professional Experience
+## Spoken languages
 
-### Web Developer Intern
-**2024**
-- Developed a quiz app and a website for events
-- Improved object-oriented programming (OOP) skills
-
-### Web and Mobile Developer
-**2023 - Present**
-- Developing web and mobile apps with HTML, Bootstrap, JavaScript, and Angular
-- Using Symfony for backend development
-- Managing projects with Trello and version control with Git
-
-## Education
-
-- **Common Core**, School 42 (largest network of IT schools in the world), 2024 - 2025
-- **Web and Mobile Developer Diploma**, ENI School of Informatics (2023 - 2024)
-
-## Certifications
-
-- **Introduction to HTML, CSS, and SQL** (Sololearn): Demonstrating a solid foundation in web development and databases.
-- **Intermediate Java** (Sololearn): Strengthening object-oriented programming skills.
-- **Galactic Solver Problem** (NASA): Participant in the international competition organized by NASA.
+French (native), English (fluent), Spanish (conversational)
 
 ## Contact
 
-- [Email](mailto:jorda.j.fr@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/melchior-jorda-354a31270/)
-- [Website](melchior-jorda.online)
-
-## GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=M-Jorda&show_icons=true&theme=radical)
-
-## Popular Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=M-Jorda&layout=compact&theme=radical)
+[Website](https://melchior-jorda.online) · [LinkedIn](https://www.linkedin.com/in/melchior-jorda-354a31270/) · [Email](mailto:jorda.j.fr@gmail.com)
