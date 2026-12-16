@@ -27,6 +27,7 @@ Catálogo, carrito, pago con Stripe y administración, con los precios recalcula
 
 ## De la escuela 42
 
+- [Minishell](https://github.com/iFreeZiiA/Minishell): un pequeño shell en C inspirado en bash (tuberías, redirecciones, `&&`, `||`, comodines), hecho con Alexandre Arroyo.
 - [philosophers](https://github.com/M-Jorda/philosophers): concurrencia en C.
 - [Módulos CPP](https://github.com/M-Jorda/CPP): C++ orientado a objetos, módulos 00 a 09.
 

@@ -27,6 +27,7 @@ Catalogue, panier, paiement Stripe et administration, avec les prix recalculés 
 
 ## Issus de l'école 42
 
+- [Minishell](https://github.com/iFreeZiiA/Minishell) : un petit shell en C inspiré de bash (pipes, redirections, `&&`, `||`, wildcards), réalisé avec Alexandre Arroyo.
 - [philosophers](https://github.com/M-Jorda/philosophers) : la concurrence en C.
 - [Modules CPP](https://github.com/M-Jorda/CPP) : C++ orienté objet, modules 00 à 09.
 

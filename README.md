@@ -27,6 +27,7 @@ Catalogue, cart, Stripe checkout and admin area, with prices recalculated server
 
 ## From School 42
 
+- [Minishell](https://github.com/iFreeZiiA/Minishell): a small bash-like shell in C (pipes, redirections, `&&`, `||`, wildcards), built with Alexandre Arroyo.
 - [philosophers](https://github.com/M-Jorda/philosophers): concurrency in C.
 - [CPP modules](https://github.com/M-Jorda/CPP): object-oriented C++, modules 00 to 09.
 
