@@ -21,6 +21,10 @@ Detecta actividad sospechosa en registros de servidor, pide un informe a un LLM 
 Lee extractos bancarios, comprueba los saldos antes de importar, compara cada mes con límites de gasto y tiene una aplicación Android.
 `Python` `FastAPI` `SQLite` `Kotlin` `Jetpack Compose`
 
+### [NainVert](https://github.com/M-Jorda/NainVert): tienda en línea de streetwear
+Catálogo, carrito, pago con Stripe y administración, con los precios recalculados en el servidor. No está en producción.
+`Vue 3` `Pinia` `Firebase` `Stripe`
+
 ## De la escuela 42
 
 - [philosophers](https://github.com/M-Jorda/philosophers): concurrencia en C.
@@ -34,7 +38,7 @@ Construyo mis aplicaciones recientes con **Claude Code**. Decido qué construir,
 
 - **Lenguajes:** Python, TypeScript, C, C++
 - **IA:** API de LLM (Claude, Gemini), modelos locales con Ollama, búsqueda aumentada, salidas estructuradas
-- **Herramientas:** Docker, PostgreSQL, Git
+- **Herramientas:** Vue, Firebase, Docker, PostgreSQL, Git
 
 ## Trayectoria
 

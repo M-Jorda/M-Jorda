@@ -21,6 +21,10 @@ Detects suspicious activity in server logs, has an LLM write a briefing, then ve
 Reads bank statements, checks the balances before importing, compares each month with spending limits, with an Android client.
 `Python` `FastAPI` `SQLite` `Kotlin` `Jetpack Compose`
 
+### [NainVert](https://github.com/M-Jorda/NainVert): Online streetwear store
+Catalogue, cart, Stripe checkout and admin area, with prices recalculated server-side. Not in production.
+`Vue 3` `Pinia` `Firebase` `Stripe`
+
 ## From School 42
 
 - [philosophers](https://github.com/M-Jorda/philosophers): concurrency in C.
@@ -34,7 +38,7 @@ I build my recent applications with **Claude Code**. I decide what to build, cho
 
 - **Languages:** Python, TypeScript, C, C++
 - **AI:** LLM APIs (Claude, Gemini), local models with Ollama, retrieval, structured output
-- **Tools:** Docker, PostgreSQL, Git
+- **Tools:** Vue, Firebase, Docker, PostgreSQL, Git
 
 ## Background
 

@@ -21,6 +21,10 @@ Détecte les activités suspectes dans des journaux de serveur, fait rédiger un
 Lit des relevés bancaires, contrôle les soldes avant l'import, compare chaque mois à des plafonds, avec une application Android.
 `Python` `FastAPI` `SQLite` `Kotlin` `Jetpack Compose`
 
+### [NainVert](https://github.com/M-Jorda/NainVert) : boutique en ligne de streetwear
+Catalogue, panier, paiement Stripe et administration, avec les prix recalculés côté serveur. Pas en production.
+`Vue 3` `Pinia` `Firebase` `Stripe`
+
 ## Issus de l'école 42
 
 - [philosophers](https://github.com/M-Jorda/philosophers) : la concurrence en C.
@@ -34,7 +38,7 @@ Je construis mes applications récentes avec **Claude Code**. Je décide quoi co
 
 - **Langages :** Python, TypeScript, C, C++
 - **IA :** API de LLM (Claude, Gemini), modèles locaux avec Ollama, recherche augmentée, sorties structurées
-- **Outils :** Docker, PostgreSQL, Git
+- **Outils :** Vue, Firebase, Docker, PostgreSQL, Git
 
 ## Parcours
 
